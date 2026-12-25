@@ -19,6 +19,3 @@ Sol 1, herbe 2, boue 5, eau 10.
 
 ## Commandes
 Flèches/ZQSD : se déplacer. E : chemins. P : pause. R : rejouer. Échap : quitter.
-
-## Aide utilisée
-Code réalisé avec l'aide de Claude (IA).
